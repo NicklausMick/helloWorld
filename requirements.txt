@@ -1,0 +1,2 @@
+# Dépendances pour les tests Python
+pytest==8.0.0

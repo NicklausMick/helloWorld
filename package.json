@@ -1,0 +1,17 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "description": "Exemples de code Hello World dans plusieurs langages",
+  "main": "src/hello_world.js",
+  "scripts": {
+    "start": "node src/hello_world.js",
+    "test": "node tests/test_hello_world.js"
+  },
+  "keywords": [
+    "hello-world",
+    "example",
+    "demo"
+  ],
+  "author": "NicklausMick",
+  "license": "MIT"
+}

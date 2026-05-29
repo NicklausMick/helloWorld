@@ -1,0 +1,48 @@
+# Ignorer les fichiers générés et les dépendances
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ignorer les dépendances Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorer les fichiers de configuration locaux
+.env
+.env.local
+.env.*.local
+
+# Ignorer les fichiers de test et de coverage
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Ignorer les fichiers temporaires
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Ignorer les fichiers de log
+*.log
